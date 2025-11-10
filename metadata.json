@@ -1,0 +1,5 @@
+{
+  "name": "Election Form OCR",
+  "description": "Upload images of Nigerian election result forms (Form EC 8A), extract the data using Gemini, and export the results as a CSV file.",
+  "requestFramePermissions": []
+}
